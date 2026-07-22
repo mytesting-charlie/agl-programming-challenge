@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "https://charlesekkel.github.io/agl-programming-challenge",
   "dependencies": {
-    "axios": "^0.27.2",
+    "axios": "^0.33.0",
     "lodash": "^4.17.21",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
